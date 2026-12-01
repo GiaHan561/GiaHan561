@@ -5,7 +5,6 @@
 - 👨‍💻 IT Student @ PTIT
 - 🤖 Exploring AI & Machine Learning
 - 🐍 Python | C++ | PyTorch | OpenCV
-- 🧠 Building projects, solving problems, learning every day.
 
 
 ![LeetCode Stats](https://leetcard.jacoblin.cool/cuvong69?theme=dark&font=Baloo&ext=contest)
